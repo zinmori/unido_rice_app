@@ -1,0 +1,63 @@
+{
+  "model_version": "AfricaRice-QA-v1.0.0",
+  "tile_size": 512,
+  "grid_cols": 8,
+  "grid_rows": 6,
+  "n_tiles": 48,
+  "scale": 100.0,
+  "pooled_dim": 800,
+  "count_cols": [
+    "Count",
+    "Broken_Count",
+    "Long_Count",
+    "Medium_Count",
+    "Black_Count",
+    "Chalky_Count",
+    "Red_Count",
+    "Yellow_Count",
+    "Green_Count"
+  ],
+  "measure_cols": [
+    "WK_Length_Average",
+    "WK_Width_Average",
+    "WK_LW_Ratio_Average",
+    "Average_L",
+    "Average_a",
+    "Average_b"
+  ],
+  "m_stats_mean": [
+    7.648381233215332,
+    2.564115285873413,
+    3.064692735671997,
+    64.19993591308594,
+    2.807239532470703,
+    15.470088005065918
+  ],
+  "m_stats_std": [
+    1.2248483896255493,
+    0.3781449496746063,
+    0.34657320380210876,
+    6.3935770988464355,
+    5.4505696296691895,
+    14.535634994506836
+  ],
+  "paddy_zero_cols": [
+    "Chalky_Count",
+    "Medium_Count",
+    "Yellow_Count",
+    "Green_Count"
+  ],
+  "brown_zero_cols": [
+    "Green_Count"
+  ],
+  "imagenet_mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "imagenet_std": [
+    0.229,
+    0.224,
+    0.225
+  ]
+}
